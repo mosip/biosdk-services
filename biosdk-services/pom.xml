@@ -73,7 +73,7 @@
 
 		<!-- ── MOSIP (kernel + commons folded into kernel-core; no kernel-bom) ─ -->
 		<kernel.core.version>1.4.1-SNAPSHOT</kernel.core.version>
-		<mosip.biometrics.util.version>1.4.0-SNAPSHOT</mosip.biometrics.util.version>
+		<mosip.biometrics.util.version>1.4.1-SNAPSHOT</mosip.biometrics.util.version>
 	</properties>
 
 	<!-- Versions only. Spring/jackson2 come from Boot parent. -->
