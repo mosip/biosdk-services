@@ -6,12 +6,12 @@ set -euo pipefail
 
 MODULE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 MODULE="biosdk-services"
-JAR_VERSION="1.4.1-SNAPSHOT"
+JAR_VERSION="1.4.0-SNAPSHOT"
 IMPL="io.mosip.mock.sdk.impl.SampleSDKV2"
 PORT="9099"
 CTX="/biosdk-service"
-MOCK_SDK_GAV="io.mosip.mock.sdk:mock-sdk:1.4.1-SNAPSHOT:jar:jar-with-dependencies"
-MOCK_SDK_JAR="mock-sdk-1.4.1-SNAPSHOT-jar-with-dependencies.jar"
+MOCK_SDK_GAV="io.mosip.mock.sdk:mock-sdk:1.4.0-SNAPSHOT:jar:jar-with-dependencies"
+MOCK_SDK_JAR="mock-sdk-1.4.0-SNAPSHOT-jar-with-dependencies.jar"
 LOCAL_DIR="${MODULE_DIR}/.local"
 UNAME_S="$(uname -s 2>/dev/null || echo unknown)"
 
@@ -122,7 +122,7 @@ download_mock_sdk() {
     return 0
   fi
   mkdir -p "$LOCAL_DIR"
-  echo "==> downloading mock-sdk 1.4.1-SNAPSHOT (jar-with-dependencies)" >&2
+  echo "==> downloading mock-sdk 1.4.0-SNAPSHOT (jar-with-dependencies)" >&2
   mvn_module -q org.apache.maven.plugins:maven-dependency-plugin:3.11.0:copy \
     "-Dartifact=${MOCK_SDK_GAV}" \
     "-DoutputDirectory=${LOCAL_DIR}" \

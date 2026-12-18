@@ -9,7 +9,7 @@ treated as approved for this product. Two runtime JARs (aspectjweaver,
 jakarta.annotation-api) are transitives whose licenses are not on that list;
 they are called out at the end and are not relicensed.
 Runtime JARs below were resolved with Maven dependency:go-offline on 2026-09-30
-from biosdk-services 1.4.1-SNAPSHOT (compile + runtime, after POM exclusions).
+from biosdk-services 1.4.0-SNAPSHOT (compile + runtime, after POM exclusions).
 
 ================================================================================
 MOSIP open-source license compatibility
@@ -136,7 +136,7 @@ Package: io.mosip.kernel:kernel-biometrics-api
 Version: 1.4.0-SNAPSHOT
 
 Package: io.mosip.kernel:kernel-core
-Version: 1.4.1-SNAPSHOT
+Version: 1.4.0-SNAPSHOT
 
 Package: org.mozilla:rhino
 Version: 1.8.1

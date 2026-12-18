@@ -7,12 +7,12 @@ REM   run-local.bat init | test | run | all
 set "MODULE_DIR=%~dp0"
 if "%MODULE_DIR:~-1%"=="\" set "MODULE_DIR=%MODULE_DIR:~0,-1%"
 set "MODULE=biosdk-services"
-set "JAR_VERSION=1.4.1-SNAPSHOT"
+set "JAR_VERSION=1.4.0-SNAPSHOT"
 set "IMPL=io.mosip.mock.sdk.impl.SampleSDKV2"
 set "PORT=9099"
 set "CTX=/biosdk-service"
-set "MOCK_SDK_GAV=io.mosip.mock.sdk:mock-sdk:1.4.1-SNAPSHOT:jar:jar-with-dependencies"
-set "MOCK_SDK_JAR=mock-sdk-1.4.1-SNAPSHOT-jar-with-dependencies.jar"
+set "MOCK_SDK_GAV=io.mosip.mock.sdk:mock-sdk:1.4.0-SNAPSHOT:jar:jar-with-dependencies"
+set "MOCK_SDK_JAR=mock-sdk-1.4.0-SNAPSHOT-jar-with-dependencies.jar"
 set "LOCAL_DIR=%MODULE_DIR%\.local"
 
 set "CMD=%~1"
@@ -102,7 +102,7 @@ exit /b 1
 call :find_mock_sdk
 if not errorlevel 1 exit /b 0
 if not exist "%LOCAL_DIR%" mkdir "%LOCAL_DIR%"
-echo ==^> downloading mock-sdk 1.4.1-SNAPSHOT ^(jar-with-dependencies^)
+echo ==^> downloading mock-sdk 1.4.0-SNAPSHOT ^(jar-with-dependencies^)
 pushd "%MODULE_DIR%"
 call mvn -q org.apache.maven.plugins:maven-dependency-plugin:3.11.0:copy "-Dartifact=%MOCK_SDK_GAV%" "-DoutputDirectory=%LOCAL_DIR%" "-Dgpg.skip=true"
 set "RC=%ERRORLEVEL%"

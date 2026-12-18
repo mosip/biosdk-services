@@ -4,9 +4,9 @@ This project uses third-party components under MOSIP-approved licenses
 (compatible with MPL 2.0 and allowed with MOSIP). Attribution is required
 for Apache-2.0. Full inventory: THIRD-PARTY-NOTICES.txt. License texts: licenses/.
 
-Runtime classpath resolved 2026-09-30 (biosdk-services 1.4.1-SNAPSHOT):
+Runtime classpath resolved 2026-09-30 (biosdk-services 1.4.0-SNAPSHOT):
 
-- MOSIP kernel-core 1.4.1-SNAPSHOT, kernel-biometrics-api 1.4.0-SNAPSHOT, Rhino 1.8.1 – MPL 2.0
+- MOSIP kernel-core 1.4.0-SNAPSHOT, kernel-biometrics-api 1.4.0-SNAPSHOT, Rhino 1.8.1 – MPL 2.0
 - Spring Boot 4.1.1 / Framework 7.0.9 / Security 7.1.1, Jackson 2.21.5 (and Jackson 3.1.5 via springdoc), Tomcat 11.0.24, HttpClient 5.6.4 and 4.5.14, Commons, Guava 33.7.1-jre, SnakeYAML 2.6, Gson 2.13.2, Micrometer 1.17.1, springdoc 3.1.1 – Apache-2.0
 - SLF4J 2.0.18, Bouncy Castle bcprov 1.85.2 / bcpkix 1.85, jsoup 1.23.2, java-jwt 3.19.4, Lombok 1.18.48 (provided) – MIT
 - JAXB runtime 2.3.9, Jakarta XML Binding API 4.0.5, OWASP Encoder 1.4.0 – BSD-3-Clause / EDL 1.0

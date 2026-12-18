@@ -21,9 +21,9 @@ Functional spec: [Biometric SDK](https://docs.mosip.io/1.2.0/biometrics/biometri
 
 | Item | Value |
 |------|--------|
-| Artifact | `io.mosip.biosdk:biosdk-services` `1.4.1-SNAPSHOT` |
+| Artifact | `io.mosip.biosdk:biosdk-services` `1.4.0-SNAPSHOT` |
 | JDK / Boot | **21** / Spring Boot **4.1.1** (Framework 7) |
-| MOSIP | `kernel-core` **1.4.1-SNAPSHOT** · `kernel-biometrics-api` **1.4.0-SNAPSHOT** · no `kernel-bom` |
+| MOSIP | `kernel-core` **1.4.0-SNAPSHOT** · `kernel-biometrics-api` **1.4.0-SNAPSHOT** · no `kernel-bom` |
 | Main type | `io.mosip.biosdk.services.SdkApplication` |
 | Controller | `io.mosip.biosdk.services.controller.MainController` |
 | SPI | `IBioApiV2` loaded by `BioSdkLibConfig` from `biosdk_bioapi_impl` |
@@ -169,7 +169,7 @@ PowerShell: always quote `"-D..."`.
 Start without the runner (after `init`):
 
 ```bat
-java -Dloader.path=<biosdk-services/.local/mock-sdk-loader.jar or vendor SDK JAR> -Dbiosdk_bioapi_impl=io.mosip.mock.sdk.impl.SampleSDKV2 -Dspring.cloud.config.enabled=false -Dspring.profiles.active=local --add-modules=ALL-SYSTEM --add-opens java.xml/jdk.xml.internal=ALL-UNNAMED --add-opens java.base/java.lang.reflect=ALL-UNNAMED --add-opens java.base/java.lang.stream=ALL-UNNAMED --add-opens java.base/java.time=ALL-UNNAMED --add-opens java.base/java.time.LocalDate=ALL-UNNAMED --add-opens java.base/java.time.LocalDateTime=ALL-UNNAMED --add-opens java.base/java.time.LocalDateTime.date=ALL-UNNAMED -jar target/biosdk-services-1.4.1-SNAPSHOT.jar
+java -Dloader.path=<biosdk-services/.local/mock-sdk-loader.jar or vendor SDK JAR> -Dbiosdk_bioapi_impl=io.mosip.mock.sdk.impl.SampleSDKV2 -Dspring.cloud.config.enabled=false -Dspring.profiles.active=local --add-modules=ALL-SYSTEM --add-opens java.xml/jdk.xml.internal=ALL-UNNAMED --add-opens java.base/java.lang.reflect=ALL-UNNAMED --add-opens java.base/java.lang.stream=ALL-UNNAMED --add-opens java.base/java.time=ALL-UNNAMED --add-opens java.base/java.time.LocalDate=ALL-UNNAMED --add-opens java.base/java.time.LocalDateTime=ALL-UNNAMED --add-opens java.base/java.time.LocalDateTime.date=ALL-UNNAMED -jar target/biosdk-services-1.4.0-SNAPSHOT.jar
 ```
 
 ### IDE
